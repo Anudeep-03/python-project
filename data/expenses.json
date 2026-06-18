@@ -1,0 +1,20 @@
+[
+    {
+        "date": "2026-06-17",
+        "category": "Food",
+        "amount": 15.5,
+        "description": "Lunch at Cafe"
+    },
+    {
+        "date": "2026-06-17",
+        "category": "Transport",
+        "amount": 5.0,
+        "description": "Bus ticket"
+    },
+    {
+        "date": "2026-06-18",
+        "category": "Groceries",
+        "amount": 42.2,
+        "description": "Weekly shopping"
+    }
+]
