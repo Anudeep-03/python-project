@@ -55,10 +55,10 @@ def deploy():
             print("Remote URL not provided. Skipping push.")
             return
 
-    # 5. Push to main branch
-    print("Pushing to origin main...")
-    # Note: We assume 'main' is the target branch.
-    run_command(["git", "push", "-u", "origin", "main"], capture=False)
+    # 5. Push to current branch
+    current_branch = run_command(["git", "rev-parse", "--abbrev-ref", "HEAD"]) or "main"
+    print(f"Pushing to origin {current_branch}...")
+    run_command(["git", "push", "-u", "origin", current_branch], capture=False)
     print("\nDeployment completed successfully!")
 
 if __name__ == "__main__":
